@@ -1,0 +1,11 @@
+<h2>Attendance</h2>
+<form method="post">
+  Date: <input type="date" name="date" required><br><br>
+
+  {% for s in students %}
+    {{ s[1] }}
+    <input type="checkbox" name="absent" value="{{ s[0] }}"> Absent<br>
+  {% endfor %}
+
+  <br><button>Submit Attendance</button>
+</form>

@@ -1,0 +1,7 @@
+<h2>Student Dashboard</h2>
+<p>Attendance Percentage: {{ percent }}%</p>
+{% if percent >= 75 %}
+<p style="color:green">Eligible</p>
+{% else %}
+<p style="color:red">Not Eligible</p>
+{% endif %}
